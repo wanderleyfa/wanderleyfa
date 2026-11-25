@@ -1,60 +1,71 @@
-# 👋 Hi there, I'm Wanderley Albuquerque  
+# 👋 Hi there, I'm Wanderley Albuquerque
 
-💻 **Backend PHP Developer | Full Stack Engineer**  
+💻 **Senior Full Stack Developer & AI Specialist** · **Staff & Tech Lead**  
 🌍 Based in Brasília, Brazil | Open to International Opportunities  
 
 ---
 
-## 🚀 About Me  
-With over ***15 years*** of experience as a Full Stack Developer, I build modern, scalable, and performance-focused web solutions. I have a strong background in the JavaScript/TypeScript ecosystem (Node.js, React, Next.js, Prisma), as well as a solid background in PHP development and its main frameworks (Laravel, CakePHP, Slim).
+## 🚀 About Me
 
-At Wanderleyfa.com, I lead the development of robust RESTful APIs, complex integrations with third-party services, and internal management systems, always prioritizing clean architecture and good software engineering practices.
+I'm a **Senior Full Stack Developer and AI Specialist** with **20+ years of experience** building robust, high-availability web applications, marketplaces, RESTful APIs, and complex integrations from backend architecture through cloud deployment.
 
-My work goes beyond code: I manage infrastructure and automation with Docker and OpenShift, and implement CI/CD pipelines to ensure continuous and secure deliveries. I am passionate about creating tools that optimize daily work—such as the @context-optimizer extension I developed for VS Code. My constant goal is to align technological innovation with efficiency and real business value.
+Working at **Staff and Tech Lead level**, I connect **engineering, product, and UX**—translating business goals into secure, scalable architectures and helping teams align technical constraints with user experience before implementation.
 
----
-
-## 🛠️ Tech Stack  
-- **Backend:** PHP (Laravel, CakePHP, Slim), Node.js  
-- **Frontend:** ReactJS, Next.js, Vue.js, Vanilla JS  
-- **DevOps & Cloud:** Docker, OpenShift, GitLab CI/CD, GitHub Actions, Bamboo, Azure DevOps  
-- **Databases:** MySQL, PostgreSQL  
-- **APIs & Security:** RESTful APIs, OAuth2, JWT, Swagger  
-- **Agile:** Scrum, Kanban  
+As an **AI-native developer**, I leverage **Claude Code, Cursor, GitHub Copilot, Spec-Driven Development, prompts, and evaluations** to accelerate delivery, document legacy systems, and remediate security vulnerabilities. To solve context bloat and token waste across AI coding assistants, I created:
+- ⚡ **[context-optimizer](https://github.com/wanderleyfa/context-optimizer)** — A universal, zero-dependency Node.js **Agent Skill & CLI** published on [skills.sh](https://skills.sh/wanderleyfa/context-optimizer) that audits 17+ AI tools, detects rule duplication, enforces *Progressive Disclosure*, and syncs instructions from `AGENTS.md`.
+- 🧩 **[@context-optimizer for VS Code](https://marketplace.visualstudio.com/items?itemName=WanderleyFerreiradeAlbuquerque.context-optimizer)** — An open-source VS Code extension to audit and optimize local AI context files.
 
 ---
 
-## 🌟 Featured Projects  
-🔹 [**wanderleyfa.com**](http://wanderleyfa.com) – Personal website & portfolio.  
+## 🛠️ Core Competencies & Tech Stack
 
-🔹 [**Tayrone Oliveira Official Website**](https://www.tayroneoliveiraoficial.com.br) –  
-Built with **Next.js** and integrated with the **YouTube Data API** to deliver dynamic content such as music videos, playlists, and live updates.  
-Implemented SEO optimization, server-side rendering, and responsive design to ensure performance and visibility.  
-
-🔹 **API Ecosystems** – Designed and implemented enterprise-grade APIs reducing integration time by 40%.  
-
-🔹 **Microservices Migration** – Led migration from monoliths to containerized microservices, improving scalability and deployment speed.  
-
-*(More projects available in my repositories 👇)* 
+- **AI & Engineering Workflows:** Context Engineering & Optimization, Universal Agent Skills (`SKILL.md`), Progressive Disclosure, Spec-Driven Development, Prompts & Evals, MCP, Claude Code, Cursor, GitHub Copilot, Gemini / Antigravity
+- **Backend & Architecture:** PHP (Laravel, Zend / Laminas, Slim, CakePHP), Node.js, TypeScript, Java 21, REST APIs, Microservices
+- **Frontend, Product & UX:** React, Next.js, TypeScript, Vue.js, Tailwind CSS, UX/UI, Product Engineering
+- **Cloud, Security & Delivery:** AWS, OpenShift, Docker, CI/CD (GitHub Actions, GitLab CI, Bamboo, Azure DevOps, Jenkins), OWASP Top 10, Secure Coding, Automated Testing
+- **Databases & Auth:** PostgreSQL, MySQL, Prisma, OAuth2, JWT, OpenAPI / Swagger
 
 ---
 
-## 📊 GitHub Stats  
+## 🌟 Featured Projects
+
+### ⚡ [context-optimizer — Universal Agent Skill & CLI](https://github.com/wanderleyfa/context-optimizer)
+Zero-dependency Node.js Agent Skill and CLI that audits AI context files across **17+ coding assistants** (`CLAUDE.md`, `AGENTS.md`, `.github/copilot-instructions.md`, `.cursor/rules`, `GEMINI.md`, MCP, etc.):
+- Classifies context token impact (`HIGH` → `MEDIUM` → `LOW` → `FREE`)
+- Detects duplicate content via Dice similarity + **7 context lint rules** (including broken file paths and stale `package.json` scripts)
+- Applies **Progressive Disclosure** and cross-tool synchronization (`sync`) to cut per-prompt token waste by **70–80%**
+```bash
+npx skills add wanderleyfa/context-optimizer
+```
+🔗 [GitHub Repository](https://github.com/wanderleyfa/context-optimizer) · [View on skills.sh](https://skills.sh/wanderleyfa/context-optimizer)
+
+---
+
+### 🧩 [@context-optimizer for VS Code](https://marketplace.visualstudio.com/items?itemName=WanderleyFerreiradeAlbuquerque.context-optimizer)
+Open-source Visual Studio Code extension that gives developers immediate visibility into AI context costs, token waste, and instruction efficiency across GitHub Copilot, Cursor, Claude, and Gemini.  
+🔗 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=WanderleyFerreiradeAlbuquerque.context-optimizer) · [Source Code](https://github.com/wanderleyfa/vscode-context-optimizer)
+
+---
+
+### 🎵 [Tayrone Oliveira — Official Website](https://www.tayroneoliveiraoficial.com.br)
+Official artist platform built with **Next.js 14, React 18, TypeScript, and Tailwind CSS**, featuring dynamic API integrations (YouTube Data API), SSR/SEO optimization, responsive design, and high-performance delivery.
+
+---
+
+### 🌐 [wanderleyfa.com](https://wanderleyfa.com)
+Multilingual (EN / PT / ES) personal portfolio built with semantic HTML, accessible UI, Schema.org structured data, and performance-first design.
+
+*(More projects and architecture deliverables available across my repositories 👇)*
+
+---
+
+## 📊 GitHub Stats
 ![Wanderley's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wanderleyfa&show_icons=true&theme=tokyonight)  
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wanderleyfa&layout=compact&theme=tokyonight)  
 
 ---
 
-## 📫 Let’s Connect  
-- 🌐 [wanderleyfa.com](http://wanderleyfa.com)  
-- 💼 [LinkedIn](https://linkedin.com/in/wanderleyfa)  
-- 📧 wanderleyfa@gmail.com  
-
----
-
-✨ *“Code is not just about solving problems — it’s about creating solutions that last.”*  
-
-
-
-“By failing to prepare, you are preparing to fail.”-  Benjamin Franklin
+## 📫 Let’s Connect
+- 🌐 Website: [wanderleyfa.com](https://wanderleyfa.com)
+- 💼 LinkedIn: [linkedin.com/in/wanderleyfa](https://www.linkedin.com/in/wanderleyfa)
+- 📧 Email: [wanderleyfa@gmail.com](mailto:wanderleyfa@gmail.com)
