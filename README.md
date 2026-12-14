@@ -1,17 +1,17 @@
 # 👋 Hi there, I'm Wanderley Albuquerque
 
-💻 **Senior Full Stack Developer & AI Specialist** · **Staff & Tech Lead**  
+💻 **Senior Full Stack Developer & AI Specialist** · **Tech Lead**  
 🌍 Based in Brasília, Brazil | Open to International Opportunities  
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Senior Full Stack Developer and AI Specialist** with **20+ years of experience** building robust, high-availability web applications, marketplaces, RESTful APIs, and complex integrations from backend architecture through cloud deployment.
+I'm a **Senior Full Stack Developer and AI Specialist** with **more than 15 years of experience** building robust, high-availability web applications, marketplaces, RESTful APIs, and complex integrations from backend architecture through cloud deployment.
 
-Working at **Staff and Tech Lead level**, I connect **engineering, product, and UX**—translating business goals into secure, scalable architectures and helping teams align technical constraints with user experience before implementation.
+As a **technical leader**, I connect **engineering, product, and UX**—translating business goals into secure, scalable architectures and helping teams align technical constraints with user experience before implementation.
 
-As an **AI-native developer**, I leverage **Claude Code, Cursor, GitHub Copilot, Spec-Driven Development, prompts, and evaluations** to accelerate delivery, document legacy systems, and remediate security vulnerabilities. To solve context bloat and token waste across AI coding assistants, I created:
+As an **AI-native developer**, I use **Claude Code, Cursor and Antigravity** daily, with **Spec-Driven Development (SDD)** and reusable prompt/context workflows, to investigate legacy codebases, document complex systems, and remediate security vulnerabilities (Fortify / OWASP). To solve context bloat and token waste across AI coding assistants, I created:
 - ⚡ **[context-optimizer](https://github.com/wanderleyfa/context-optimizer)** — A universal, zero-dependency Node.js **Agent Skill & CLI** published on [skills.sh](https://skills.sh/wanderleyfa/context-optimizer) that audits 17+ AI tools, detects rule duplication, enforces *Progressive Disclosure*, and syncs instructions from `AGENTS.md`.
 - 🧩 **[@context-optimizer for VS Code](https://marketplace.visualstudio.com/items?itemName=WanderleyFerreiradeAlbuquerque.context-optimizer)** — An open-source VS Code extension to audit and optimize local AI context files.
 
@@ -19,11 +19,11 @@ As an **AI-native developer**, I leverage **Claude Code, Cursor, GitHub Copilot,
 
 ## 🛠️ Core Competencies & Tech Stack
 
-- **AI & Engineering Workflows:** Context Engineering & Optimization, Universal Agent Skills (`SKILL.md`), Progressive Disclosure, Spec-Driven Development, Prompts & Evals, MCP, Claude Code, Cursor, GitHub Copilot, Gemini / Antigravity
-- **Backend & Architecture:** PHP (Laravel, Zend / Laminas, Slim, CakePHP), Node.js, TypeScript, Java 21, REST APIs, Microservices
-- **Frontend, Product & UX:** React, Next.js, TypeScript, Vue.js, Tailwind CSS, UX/UI, Product Engineering
-- **Cloud, Security & Delivery:** AWS, OpenShift, Docker, CI/CD (GitHub Actions, GitLab CI, Bamboo, Azure DevOps, Jenkins), OWASP Top 10, Secure Coding, Automated Testing
-- **Databases & Auth:** PostgreSQL, MySQL, Prisma, OAuth2, JWT, OpenAPI / Swagger
+- **AI & Engineering Workflows:** Context Engineering & Optimization, Universal Agent Skills (`SKILL.md`), Progressive Disclosure, Spec-Driven Development (SDD), Claude Code, Cursor, Antigravity
+- **Backend & Architecture:** TypeScript, Node.js, PHP (Laravel, Zend / Laminas, Slim, CakePHP), RESTful APIs, distributed systems, Clean Architecture, SOLID, financial integrations, payments and credit checks
+- **Frontend, Product & UX:** React, Next.js (SSR/SSG), TypeScript, Vue.js, UX/UI, Product Engineering
+- **Cloud, Security & Delivery:** AWS, Red Hat OpenShift, Docker, CI/CD (GitHub Actions, Azure DevOps, Bamboo, Jenkins), OWASP, Secure Coding, automated testing, code review
+- **Databases & APIs:** PostgreSQL, MySQL, data modeling, OpenAPI / Swagger
 
 ---
 
@@ -52,10 +52,16 @@ Official artist platform built with **Next.js 14, React 18, TypeScript, and Tail
 
 ---
 
-### 🌐 [wanderleyfa.com](https://wanderleyfa.com)
+### 🌐 [wanderleyfa.com.br](https://wanderleyfa.com.br)
 Multilingual (EN / PT / ES) personal portfolio built with semantic HTML, accessible UI, Schema.org structured data, and performance-first design.
 
 *(More projects and architecture deliverables available across my repositories 👇)*
+
+---
+
+## 🌍 Languages
+
+- English (Full Professional)
 
 ---
 
@@ -66,6 +72,6 @@ Multilingual (EN / PT / ES) personal portfolio built with semantic HTML, accessi
 ---
 
 ## 📫 Let’s Connect
-- 🌐 Website: [wanderleyfa.com](https://wanderleyfa.com)
+- 🌐 Website: [wanderleyfa.com.br](https://wanderleyfa.com.br)
 - 💼 LinkedIn: [linkedin.com/in/wanderleyfa](https://www.linkedin.com/in/wanderleyfa)
 - 📧 Email: [wanderleyfa@gmail.com](mailto:wanderleyfa@gmail.com)
