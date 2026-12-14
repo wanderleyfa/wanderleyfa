@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Wanderley Albuquerque
 
-💻 **Senior Full Stack Developer & AI Specialist** · **Tech Lead**  
+💻 **Senior Full Stack Developer & AI Specialist** · 
 🌍 Based in Brasília, Brazil | Open to International Opportunities  
 
 ---
