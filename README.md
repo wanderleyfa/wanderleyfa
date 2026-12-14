@@ -1,13 +1,13 @@
 # 👋 Hi there, I'm Wanderley Albuquerque
 
-💻 **Senior Full Stack Developer & AI Specialist** · 
+💻 **Senior Full Stack Developer** · **Tech Lead**  
 🌍 Based in Brasília, Brazil | Open to International Opportunities  
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Senior Full Stack Developer and AI Specialist** with **more than 15 years of experience** building robust, high-availability web applications, marketplaces, RESTful APIs, and complex integrations from backend architecture through cloud deployment.
+I'm a **Senior Full Stack Developer** with **more than 15 years of experience** building robust, high-availability web applications, marketplaces, RESTful APIs, and complex integrations from backend architecture through cloud deployment.
 
 As a **technical leader**, I connect **engineering, product, and UX**—translating business goals into secure, scalable architectures and helping teams align technical constraints with user experience before implementation.
 
