@@ -33,7 +33,7 @@ As an **AI-native developer**, I use **Claude Code, Cursor and Antigravity** dai
 Zero-dependency Node.js Agent Skill and CLI that audits AI context files across **17+ coding assistants** (`CLAUDE.md`, `AGENTS.md`, `.github/copilot-instructions.md`, `.cursor/rules`, `GEMINI.md`, MCP, etc.):
 - Classifies context token impact (`HIGH` → `MEDIUM` → `LOW` → `FREE`)
 - Detects duplicate content via Dice similarity + **7 context lint rules** (including broken file paths and stale `package.json` scripts)
-- Applies **Progressive Disclosure** and cross-tool synchronization (`sync`) to cut per-prompt token waste by **70–80%**
+- Applies **Progressive Disclosure** and cross-tool synchronization (`sync`) to cut per-prompt token waste
 ```bash
 npx skills add wanderleyfa/context-optimizer
 ```
