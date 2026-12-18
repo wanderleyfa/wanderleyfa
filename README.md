@@ -11,7 +11,7 @@ I'm a **Senior Full Stack Developer** with **more than 15 years of experience** 
 
 As a **technical leader**, I connect **engineering, product, and UX**—translating business goals into secure, scalable architectures and helping teams align technical constraints with user experience before implementation.
 
-As an **AI-native developer**, I use **Claude Code, Cursor and Antigravity** daily, with **Spec-Driven Development (SDD)** and reusable prompt/context workflows, to investigate legacy codebases, document complex systems, and remediate security vulnerabilities (Fortify / OWASP). To solve context bloat and token waste across AI coding assistants, I created:
+As an **AI-native developer**, I use **Claude Code, Cursor and Antigravity** daily, with **Spec-Driven Development (SDD)** and reusable prompt/context workflows, to investigate legacy codebases, document complex systems, and remediate security vulnerabilities (Fortify findings from 30,000 to just over 8,000 in just over 7 months; SDD adopted by 2 teams of 8 with 30% faster delivery and 55% less rework in 3 months, measured in Jira; about half of 30 legacy modules documented with AI agents). To solve context bloat and token waste across AI coding assistants, I created:
 - ⚡ **[context-optimizer](https://github.com/wanderleyfa/context-optimizer)** — A universal, zero-dependency Node.js **Agent Skill & CLI** published on [skills.sh](https://skills.sh/wanderleyfa/context-optimizer) that audits 17+ AI tools, detects rule duplication, enforces *Progressive Disclosure*, and syncs instructions from `AGENTS.md`.
 - 🧩 **[@context-optimizer for VS Code](https://marketplace.visualstudio.com/items?itemName=WanderleyFerreiradeAlbuquerque.context-optimizer)** — An open-source VS Code extension to audit and optimize local AI context files.
 
@@ -20,10 +20,10 @@ As an **AI-native developer**, I use **Claude Code, Cursor and Antigravity** dai
 ## 🛠️ Core Competencies & Tech Stack
 
 - **AI & Engineering Workflows:** Context Engineering & Optimization, Universal Agent Skills (`SKILL.md`), Progressive Disclosure, Spec-Driven Development (SDD), Claude Code, Cursor, Antigravity
-- **Backend & Architecture:** TypeScript, Node.js, PHP (Laravel, Zend / Laminas, Slim, CakePHP), RESTful APIs, distributed systems, Clean Architecture, SOLID, financial integrations, payments and credit checks
-- **Frontend, Product & UX:** React, Next.js (SSR/SSG), TypeScript, Vue.js, UX/UI, Product Engineering
-- **Cloud, Security & Delivery:** AWS, Red Hat OpenShift, Docker, CI/CD (GitHub Actions, Azure DevOps, Bamboo, Jenkins), OWASP, Secure Coding, automated testing, code review
-- **Databases & APIs:** PostgreSQL, MySQL, data modeling, OpenAPI / Swagger
+- **Backend & Architecture:** TypeScript, Node.js, NestJS, PHP (Zend / Laminas, Laravel, CakePHP), RESTful APIs, Clean Architecture, SOLID, financial integrations
+- **Frontend:** React, TypeScript, Vue.js, Twig
+- **Infrastructure & Delivery:** Docker, Kubernetes, CI/CD, OWASP, secure coding, automated testing, code review
+- **Databases & APIs:** PostgreSQL, MongoDB, MySQL, data modeling, OpenAPI / Swagger
 
 ---
 
@@ -61,7 +61,8 @@ Multilingual (EN / PT / ES) personal portfolio built with semantic HTML, accessi
 
 ## 🌍 Languages
 
-- English (Full Professional)
+- English (professional working proficiency — speaks, listens and reads well; pronunciation may carry an accent)
+- Portuguese (native)
 
 ---
 
